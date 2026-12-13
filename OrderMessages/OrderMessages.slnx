@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../SendEmail/SendEmail.csproj" />
+  <Project Path="../SendNotif/SendNotif.csproj" />
+  <Project Path="../SendSms/SendSms.csproj" />
+  <Project Path="../Utils/Utils/Utils.csproj" Id="2d3d4a3a-000d-4feb-892c-efe0770a79ad" />
+  <Project Path="OrderMessages/FinallyOrder.csproj" />
+</Solution>
